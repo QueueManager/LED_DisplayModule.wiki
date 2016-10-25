@@ -1,4 +1,4 @@
-![UfalLogo]()
+![UfalLogo](https://github.com/QueueManager/LED_DisplayModule/blob/master/ufal.png)
 ![ICLogo]()
 
 #Circuito

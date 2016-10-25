@@ -2,5 +2,6 @@
   * [Visão geral]()
   * [Alunos]()
   * [Circuito]()
+  * [Submódulos]()
 * [Master]()
 * [Slaves]()

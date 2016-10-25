@@ -1,5 +1,5 @@
 #Visão geral
-São os PICs responsáveis por controlar o display da senha atual e o display da senha anterior. Quando uma funcionalidade for exclusiva de um slave, indicaremos por colchetes. Por exemplo:
+São os submódulos responsáveis por controlar o display da senha atual e o display da senha anterior. Quando uma funcionalidade for exclusiva de um slave, indicaremos por colchetes. Por exemplo:
 
 * Funcionalidade B [CURRENT]
 
@@ -9,7 +9,7 @@ São os PICs responsáveis por controlar o display da senha atual e o display da
 
 > PREV - slave da senha anterior
 
-É implementado em um PIC16F628A.
+Estes submódulos são implementados no PIC16F628A. Cada slave possui um PIC.
 
 Para que os 6 displays de 7 segmentos funcionem, ligaremos somente um display de cada vez. Entretanto, chavearemos esta ligação tão rápidamente, que o efeito visto pelo usuário será que todos os displays estarão ligados ao mesmo tempo. Para isto, utilizaremos um "contador" que será explicado em breve.
 

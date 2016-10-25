@@ -6,6 +6,13 @@ Este submódulo é implementado em um PIC16F688 e possui duas funcinalidades bá
 * Controlar os dois PICs slaves.
 
 #Barramentos
+##Entrada
+* n bits para a comunicação wi-fi
+
+##Saída
+* 4 bits de dados
+* 1 bit de interrupção
+* 1 bit para identificar o tipo de interrupção
 
 #Wi-fi
 ##Formato da mensagem recebida

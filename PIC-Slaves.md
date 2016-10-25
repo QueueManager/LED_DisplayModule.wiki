@@ -1,5 +1,15 @@
 #Visão geral
-É o responsável por controlar o display da senha atual. É implementado em um PIC16F628A.
+São os PICs responsáveis por controlar o display da senha atual e o display da senha anterior. Quando uma funcionalidade for exclusiva de um slave, indicaremos por colchetes. Por exemplo:
+
+* Funcionalidade B [CURRENT]
+
+* Funcionalidade F [PREV]
+
+> CURRENT - slave da senha autal
+
+> PREV - slave da senha anterior
+
+É implementado em um PIC16F628A.
 
 Para que os 6 displays de 7 segmentos funcionem, ligaremos somente um display de cada vez. Entretanto, chavearemos esta ligação tão rápidamente, que o efeito visto pelo usuário será que todos os displays estarão ligados ao mesmo tempo. Para isto, utilizaremos um "contador" que será explicado em breve.
 
@@ -33,6 +43,6 @@ O contador deslocará um bit para a esquerda, de forma circular, a cada x segund
 
 #Algoritmos
 ##Receber dados do Master
-##Update display
-##Piscar display
+##Update display [PREV]
+##Piscar display [CURRENT]
 ##Contador

@@ -1,7 +1,7 @@
 #Visão geral
->É o responsável por controlar o display da senha atual. É implementado em um PIC16F628A.
+É o responsável por controlar o display da senha atual. É implementado em um PIC16F628A.
 
-Para que os 6 displays de 7 segmentos funcionem, ligaremos somente um display de cada vez. Entretanto ligaremos eles de forma
+Para que os 6 displays de 7 segmentos funcionem, ligaremos somente um display de cada vez. Entretanto, chavearemos esta ligação tão rápidamente, que o efeito visto pelo usuário será que todos os displays estarão ligados ao mesmo tempo. Para isto, utilizaremos um "contador" que será explicado em breve.
 
 #Barramentos
 ##Entradas
@@ -12,5 +12,23 @@ Para que os 6 displays de 7 segmentos funcionem, ligaremos somente um display de
 ##Saídas
 * 6 bits do contador [RA6|RA4|RA3|RA2|RA1|RA0]
 * 4 bits de dados [RB4|RB3|RB2|RB1]
+
+#Contador
+O contador deslocará um bit para a esquerda, de forma circular, a cada x segundos. Por exemplo:
+>x1x11110
+
+>x1x11101
+
+>x1x11011
+
+>x1x10111
+
+>x1x01111
+
+>x0x11111
+
+>x1x11110
+
+>...
 
 #Algoritmos

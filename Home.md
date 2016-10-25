@@ -1,1 +1,7 @@
-Welcome to the LED_DisplayModule wiki!
+#Circuito
+![](https://github.com/QueueManager/LED_DisplayModule/overview.png)
+
+#Submódulos
+* [PIC Master](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master)
+* [PIC Slave 1](https://github.com/QueueManager/LED_DisplayModule)
+* [PIC Slave 2](https://github.com/QueueManager/LED_DisplayModule)

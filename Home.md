@@ -1,4 +1,4 @@
-#Visão Geral
+#Visão geral
 ![logos](https://github.com/QueueManager/LED_DisplayModule/blob/master/logos.png)
 
 ##Alunos
@@ -14,5 +14,5 @@
 >Display de 7 segmentos de cátodo comum.
 
 ##Submódulos
-* [PIC Master](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master)
-* [PIC Slaves](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Slaves)
+* [Master](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master)
+* [Slaves](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Slaves)

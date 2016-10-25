@@ -46,3 +46,4 @@ O contador deslocará um bit para a esquerda, de forma circular, a cada x segund
 ##Update display [PREV]
 ##Piscar display [CURRENT]
 ##Contador
+![counter_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/counter.png)

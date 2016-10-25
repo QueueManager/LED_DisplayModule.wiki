@@ -29,6 +29,6 @@ A lista de bytes, em hexadecimal, permitidos é apresentada abaixo:
 
 #Algoritmos
 ##Receber uma mensagem via Wi-fi
-##Enviar dados para um slave
+##Enviar dados para um Slave
 ##Atualizar senhas
 

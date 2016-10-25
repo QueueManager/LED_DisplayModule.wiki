@@ -1,5 +1,5 @@
-![UfalLogo](https://github.com/QueueManager/LED_DisplayModule/blob/master/ufal.png)
-![ICLogo]()
+![UfalLogo]()
+![ICLogo](https://github.com/QueueManager/LED_DisplayModule/blob/master/logo-ic.png)
 
 #Circuito
 ![temporary overview](https://github.com/QueueManager/LED_DisplayModule/blob/master/overview.jpg)

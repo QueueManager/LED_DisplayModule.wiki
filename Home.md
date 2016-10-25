@@ -1,8 +1,7 @@
-![UfalLogo]()
-![ICLogo](https://github.com/QueueManager/LED_DisplayModule/blob/master/logo-ic.png)
+![logos](https://github.com/QueueManager/LED_DisplayModule/blob/master/logos.png)
 
 #Circuito
-![temporary overview](https://github.com/QueueManager/LED_DisplayModule/blob/master/overview.jpg)
+![temporary_overview](https://github.com/QueueManager/LED_DisplayModule/blob/master/overview.jpg)
 >Display de 7 segmentos de cátodo comum.
 
 #Submódulos

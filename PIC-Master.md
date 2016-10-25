@@ -7,7 +7,7 @@ Este submódulo é implementado em um PIC16F688 e possui duas funcinalidades bá
 
 #Barramentos
 ##Entrada
-* n bits para a comunicação wi-fi
+* n bits para a comunicação Wi-fi
 
 ##Saída
 * 4 bits de dados
@@ -17,12 +17,18 @@ Este submódulo é implementado em um PIC16F688 e possui duas funcinalidades bá
 
 #Wi-fi
 ##Formato da mensagem recebida
-A mensagem recebida deve conter 6 bytes. Esses bytes correspondem a senha que será mostrada no display.
+A mensagem recebida deve conter 6 bytes. Esses bytes correspondem a senha que será mostrada no display. Por exemplo:
+>02C261
 
 A lista de bytes, em hexadecimal, permitidos é apresentada abaixo:
 >0 1 2 3 4 5 6 7 8 9 A C E F
-
+>* A - Caixa Preferencial
+>* C - Caixa
+>* E - Gerente Preferencial
+>* F - Gerente
 
 #Algoritmos
-
+##Receber uma mensagem via Wi-fi
+##Enviar dados para um slave
+##Atualizar senhas
 

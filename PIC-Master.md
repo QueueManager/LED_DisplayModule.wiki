@@ -5,7 +5,7 @@ Este submódulo é implementado em um PIC16F688 e possui duas funcinalidades bá
 * Receber uma senha por meio da comunicação wi-fi.
 * Controlar os dois PICs slaves.
 
-#Indice
+#Índice
 * [[Barramentos|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master#barramentos]]
 * [[Wi-fi|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master#wi-fi]]
 * [[Algoritmos|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master#algoritmos]]

@@ -13,6 +13,7 @@ Este submódulo é implementado em um PIC16F688 e possui duas funcinalidades bá
 * 4 bits de dados
 * 1 bit de interrupção
 * 1 bit para identificar o tipo de interrupção
+* m bits para acionar o buzzer
 
 #Wi-fi
 ##Formato da mensagem recebida

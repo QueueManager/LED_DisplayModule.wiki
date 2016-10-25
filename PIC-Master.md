@@ -6,9 +6,9 @@ Este submódulo é implementado em um PIC16F688 e possui duas funcinalidades bá
 * Controlar os dois PICs slaves.
 
 #Indice
-* [[Barramentos|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master/_edit#barramentos]]
-* [[Wi-fi|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master/_edit#wi-fi]]
-* [[Algoritmos|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master/_edit#algoritmos]]
+* [[Barramentos|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master#barramentos]]
+* [[Wi-fi|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master#wi-fi]]
+* [[Algoritmos|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master#algoritmos]]
 
 #Barramentos
 ##Entrada

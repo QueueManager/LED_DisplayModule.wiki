@@ -1,4 +1,6 @@
 * [Home]()
   * [Visão geral]()
+  * [Alunos]()
+  * [Circuito]()
 * [Master]()
 * [Slaves]()

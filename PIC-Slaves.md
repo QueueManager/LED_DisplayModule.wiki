@@ -13,7 +13,7 @@ Estes submódulos são implementados no PIC16F628A. Cada slave possui um PIC.
 
 Para que os 6 displays de 7 segmentos funcionem, ligaremos somente um display de cada vez. Entretanto, chavearemos esta ligação tão rápidamente, que o efeito visto pelo usuário será que todos os displays estarão ligados ao mesmo tempo. Para isto, utilizaremos um "contador" que será explicado em breve.
 
-#Indice
+#Índice
 * [[Barramentos|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Slaves#barramentos]]
 * [[Contador|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Slaves#contador]]
 * [[Algoritmos|https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Slaves#algoritmos]]

@@ -32,3 +32,7 @@ O contador deslocará um bit para a esquerda, de forma circular, a cada x segund
 >...
 
 #Algoritmos
+##Receber dados do Master
+##Update display
+##Piscar display
+##Contador

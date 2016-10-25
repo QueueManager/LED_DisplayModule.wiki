@@ -1,16 +1,16 @@
-#Display de LED
+#Visão Geral
 ![logos](https://github.com/QueueManager/LED_DisplayModule/blob/master/logos.png)
 
-#Alunos
+##Alunos
 * César Augusto
 * Gustavo Costa
 * Matheus Tenório
 * Pedro Henrique
 
-#Circuito
+##Circuito
 ![temporary_overview](https://github.com/QueueManager/LED_DisplayModule/blob/master/overview.jpg)
 >Display de 7 segmentos de cátodo comum.
 
-#Submódulos
+##Submódulos
 * [PIC Master](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master)
 * [PIC Slaves](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Slaves)

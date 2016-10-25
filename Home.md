@@ -1,7 +1,7 @@
 #Visão geral
 ![logos](https://github.com/QueueManager/LED_DisplayModule/blob/master/logos.png)
 
-Este módulo possui como principal funcionalidade mostrar a senha atual e a senha anterior, num sistema de filas.
+Este módulo possui como principal funcionalidade mostrar a senha atual e a senha anterior, num sistema de gerenciamento de filas.
 
 ##Alunos
 * César Augusto

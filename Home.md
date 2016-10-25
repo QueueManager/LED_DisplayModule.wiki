@@ -14,5 +14,5 @@
 >Display de 7 segmentos de cátodo comum.
 
 ##Submódulos
-* [Master](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master)
-* [Slaves](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Slaves)
+* [Master](https://github.com/QueueManager/LED_DisplayModule/wiki/Master)
+* [Slaves](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves)

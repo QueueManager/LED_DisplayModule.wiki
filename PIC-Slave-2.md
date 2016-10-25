@@ -1,5 +1,0 @@
-#Visão geral
-
-#Barramentos
-
-#Algoritmos

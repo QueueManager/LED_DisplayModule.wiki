@@ -1,5 +1,6 @@
 #Visão geral
-É o responsável por controlar o display da senha atual. É implementado em um PIC16F628A
+É o responsável por controlar o display da senha atual. É implementado em um PIC16F628A.
+Este submodulos
 
 #Barramentos
 ##Entradas
@@ -10,7 +11,5 @@
 ##Saídas
 * 6 bits do contador [RA6|RA4|RA3|RA2|RA1|RA0]
 * 4 bits de dados [RB4|RB3|RB2|RB1]
-
-#Características
 
 #Algoritmos

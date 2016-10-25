@@ -1,5 +1,5 @@
 #Circuito
-![](https://github.com/QueueManager/LED_DisplayModule/overview.png)
+![](https://github.com/QueueManager/LED_DisplayModule/overview.jpg)
 
 #Submódulos
 * [PIC Master](https://github.com/QueueManager/LED_DisplayModule/wiki/PIC-Master)

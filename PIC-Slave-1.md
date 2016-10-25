@@ -1,5 +1,5 @@
 #Visão geral
-É o responsável por controlar o display da senha atual. É implementado em um PIC16F628A.
+>É o responsável por controlar o display da senha atual. É implementado em um PIC16F628A.
 
 Para que os 6 displays de 7 segmentos funcionem, ligaremos somente um display de cada vez. Entretanto ligaremos eles de forma
 

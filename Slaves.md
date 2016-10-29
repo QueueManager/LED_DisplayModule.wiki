@@ -1,13 +1,5 @@
 #Visão geral
-São os submódulos responsáveis por controlar o display da senha atual e o display da senha anterior. Quando uma funcionalidade for exclusiva de um slave, indicaremos por colchetes. Por exemplo:
-
-* Funcionalidade B [CURRENT]
-
-* Funcionalidade F [PREV]
-
-> CURRENT - slave da senha autal
-
-> PREV - slave da senha anterior
+São os submódulos responsáveis por controlar o display da senha atual e o display da senha anterior.
 
 Estes submódulos são implementados no PIC16F628A. Cada slave possui um PIC.
 
@@ -54,6 +46,6 @@ O contador deslocará um bit para a esquerda, de forma circular, a cada x segund
 ##Enviar dados para o display
 ![sendData_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/sendData.png)
 ##Atualizar display
-##Piscar display [CURRENT]
+![updateDisplay_algorithm]()
 ##Receber dados do Master
 ![receiveData_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/receiveData.png?raw=true)

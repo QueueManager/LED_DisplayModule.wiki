@@ -40,7 +40,7 @@ O contador deslocará um bit para a esquerda, de forma circular, a cada x segund
 
 #Algoritmos
 ##Loop principal
-![mainLoop_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/mainLoop.png?raw=true)
+![mainLoop_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/aca58128a683f45bbb7c5c70326b1fb955de8e74/mainLoop.png?raw=true)
 ##Contador
 ![counter_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/counter.png)
 ##Enviar dados para o display

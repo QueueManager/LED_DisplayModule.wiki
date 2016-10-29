@@ -56,4 +56,4 @@ O contador deslocará um bit para a esquerda, de forma circular, a cada x segund
 ##Atualizar display
 ##Piscar display [CURRENT]
 ##Receber dados do Master
-![receiveData_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/receiveData.png)
+![receiveData_algorithm]()

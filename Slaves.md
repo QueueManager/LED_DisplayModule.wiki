@@ -47,8 +47,13 @@ O contador deslocará um bit para a esquerda, de forma circular, a cada x segund
 >...
 
 #Algoritmos
-##Receber dados do Master
-##Update display [PREV]
-##Piscar display [CURRENT]
+##Loop principal
+![mainLoop_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/mainLoop.png)
 ##Contador
 ![counter_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/counter.png)
+##Enviar dados para o display
+![sendData_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/sendData.png)
+##Atualizar display
+##Piscar display [CURRENT]
+##Receber dados do Master
+![receiveData_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/master/receiveData.png)

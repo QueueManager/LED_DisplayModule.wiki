@@ -34,6 +34,7 @@ A lista de bytes, em hexadecimal, permitidos é apresentada abaixo:
 
 #Algoritmos
 ##Fluxo padrão de funcionamento
+![standardFlow_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/0c7dccc6da9c9d0d8d401bdbffa0f6aa06216c69/algorithm/standardFlow.png?raw=true)
 
 ##Receber uma mensagem via Wi-fi
 //TODO

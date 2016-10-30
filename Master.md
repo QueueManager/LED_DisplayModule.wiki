@@ -46,4 +46,4 @@ A lista de bytes, em hexadecimal, permitidos é apresentada abaixo:
 ![updateDisplayMaster_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/80a3102a08cfcdb343e582d48a2ca058ab9c30d7/algorithm/updateDisplayMaster.png?raw=true)
 
 ##Acionar Buzzer
-![]()
+![triggerBuzzer_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/80a3102a08cfcdb343e582d48a2ca058ab9c30d7/algorithm/triggerBuzzer.png?raw=true)

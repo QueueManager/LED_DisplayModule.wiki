@@ -33,6 +33,8 @@ A lista de bytes, em hexadecimal, permitidos é apresentada abaixo:
 >* F - Gerente
 
 #Algoritmos
+##Fluxo padrão de funcionamento
+
 ##Receber uma mensagem via Wi-fi
 //TODO
 

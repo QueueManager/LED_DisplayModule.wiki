@@ -3,7 +3,6 @@
   * [Alunos](https://github.com/QueueManager/LED_DisplayModule/wiki#alunos)
   * [Circuito](https://github.com/QueueManager/LED_DisplayModule/wiki#circuito)
   * [Submódulos](https://github.com/QueueManager/LED_DisplayModule/wiki#subm%C3%B3dulos)
-
 * [Master](https://github.com/QueueManager/LED_DisplayModule/wiki/Master)
   * [Visão geral](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#vis%C3%A3o-geral)
   * [Barramentos](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#barramentos)
@@ -14,7 +13,6 @@
     * [Enviar dados para um Slave](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#enviar-dados-para-um-slave)
     * [Atualizar senhas](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#atualizar-senhas)
     * [Acionar Buzzer](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#acionar-buzzer)
-
 * [Slaves](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves)
   * [Visão geral](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves#vis%C3%A3o-geral)
   * [Barramentos](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves#barramentos)

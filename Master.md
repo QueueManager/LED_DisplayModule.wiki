@@ -18,7 +18,7 @@ Este submódulo é implementado em um [PIC16F688](https://github.com/QueueManage
 * 4 bits de dados
 * 1 bit de interrupção
 * 1 bit para identificar o tipo de interrupção
-* m bits para acionar o buzzer
+* 1 bit para acionar o buzzer
 
 #Wi-fi
 ##Formato da mensagem recebida
@@ -34,6 +34,10 @@ A lista de bytes, em hexadecimal, permitidos é apresentada abaixo:
 
 #Algoritmos
 ##Receber uma mensagem via Wi-fi
+//TODO
+
 ##Enviar dados para um Slave
+
 ##Atualizar senhas
 
+##Acionar Buzzer

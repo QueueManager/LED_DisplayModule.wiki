@@ -13,7 +13,7 @@
     * [Receber uma mensagem via Wi-fi](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#receber-uma-mensagem-via-wi-fi)
     * [Enviar dados para um Slave](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#enviar-dados-para-um-slave)
     * [Atualizar senhas](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#atualizar-senhas)
-    * [Acionar o Buzzer](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#acionar-o-buzzer)
+    * [Acionar Buzzer](https://github.com/QueueManager/LED_DisplayModule/wiki/Master#acionar-buzzer)
 
 * [Slaves](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves)
   * [Visão geral](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves#vis%C3%A3o-geral)

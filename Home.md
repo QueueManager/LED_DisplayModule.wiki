@@ -10,7 +10,7 @@ Este módulo possui como principal funcionalidade mostrar a senha atual e a senh
 * Pedro Henrique
 
 ##Circuito
-![temporary_overview](https://github.com/QueueManager/LED_DisplayModule/blob/master/docs/overview.jpg?raw=true)
+![temporary_overview](https://github.com/QueueManager/LED_DisplayModule/blob/a514ba068d767530fcd963abef29637f8e21adb8/docs/overview.jpg?raw=true)
 >Imagem temporaria.
 
 >Display de 7 segmentos de cátodo comum.

@@ -43,5 +43,7 @@ A lista de bytes, em hexadecimal, permitidos é apresentada abaixo:
 ![sendDataMaster_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/0c7dccc6da9c9d0d8d401bdbffa0f6aa06216c69/algorithm/sendDataMaster.png?raw=true)
 
 ##Atualizar senhas
+![updateDisplayMaster_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/80a3102a08cfcdb343e582d48a2ca058ab9c30d7/algorithm/updateDisplayMaster.png?raw=true)
 
 ##Acionar Buzzer
+![]()

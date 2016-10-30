@@ -1,7 +1,7 @@
 #Visão geral
 São os submódulos responsáveis por controlar o display da senha atual e o display da senha anterior.
 
-Estes submódulos são implementados no PIC16F628A. Cada slave possui um PIC.
+Estes submódulos são implementados no [PIC16F628A](https://github.com/QueueManager/LED_DisplayModule/blob/175f12ca2fb36be9b15a39f7bc4fe3df6267cf8d/docs/PIC16f628.pdf). Cada slave possui um PIC.
 
 Para que os 6 displays de 7 segmentos funcionem, ligaremos somente um display de cada vez. Entretanto, chavearemos esta ligação tão rápidamente, que o efeito visto pelo usuário será que todos os displays estarão ligados ao mesmo tempo. Para isto, utilizaremos um "contador" que será explicado em breve.
 

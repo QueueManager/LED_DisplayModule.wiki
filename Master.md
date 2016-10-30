@@ -40,6 +40,7 @@ A lista de bytes, em hexadecimal, permitidos é apresentada abaixo:
 //TODO
 
 ##Enviar dados para um Slave
+![sendDataMaster_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/0c7dccc6da9c9d0d8d401bdbffa0f6aa06216c69/algorithm/sendDataMaster.png?raw=true)
 
 ##Atualizar senhas
 

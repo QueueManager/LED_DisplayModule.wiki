@@ -22,5 +22,4 @@
     * [Contador](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves#contador-1)
     * [Enviar dados para o display](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves#enviar-dados-para-o-display)
     * [Atualizar display](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves#atualizar-display)
-    * [Piscar display](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves#piscar-display-current)
     * [Receber dados do Master](https://github.com/QueueManager/LED_DisplayModule/wiki/Slaves#receber-dados-do-master)

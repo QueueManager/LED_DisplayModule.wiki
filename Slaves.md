@@ -48,8 +48,11 @@ O contador deslocará um bit para a esquerda, de forma circular, a cada x segund
 ##Enviar dados para o display
 ![sendData_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/a514ba068d767530fcd963abef29637f8e21adb8/algorithm/sendData.png?raw=true)
 
+##Adiquirir dados da entrada
+![getDataIn_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/14561130dd446e1250a0a5e402b6cf5a05343339/algorithm/imgs/getDataIn.png)
+
 ##Atualizar display
-![updateDisplay_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/a514ba068d767530fcd963abef29637f8e21adb8/algorithm/updateDisplay.png?raw=true)
+![updateDisplay_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/14561130dd446e1250a0a5e402b6cf5a05343339/algorithm/imgs/updateDisplay.png)
 
 ##Receber dados do Master
-![receiveData_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/29b04725d9c37e162fae03da846f1e7e1aeb7888/algorithm/imgs/receiveData.png?raw=true)
+![receiveData_algorithm](https://github.com/QueueManager/LED_DisplayModule/blob/14561130dd446e1250a0a5e402b6cf5a05343339/algorithm/imgs/receiveData.png)

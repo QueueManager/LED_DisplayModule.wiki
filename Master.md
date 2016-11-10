@@ -12,7 +12,8 @@ Este submódulo é implementado em um [PIC16F688](https://github.com/QueueManage
 
 #Barramentos
 ##Entrada
-* n bits para a comunicação Wi-fi
+* 1 bit para a recepção de dados Wi-fi [RB1]
+* 1 bit para a transmissão de dados Wi-fi [RB2]
 
 ##Saída
 * 4 bits de dados

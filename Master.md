@@ -12,14 +12,14 @@ Este submódulo é implementado em um [PIC16F688](https://github.com/QueueManage
 
 #Barramentos
 ##Entrada
-* 1 bit para a recepção de dados Wi-fi [RB1]
-* 1 bit para a transmissão de dados Wi-fi [RB2]
+* 1 bit para a recepção (RX) de dados Wi-fi [RB1]
+* 1 bit para a transmissão (TX) de dados Wi-fi [RB2]
 
 ##Saída
-* 4 bits de dados
-* 1 bit de interrupção
-* 1 bit para identificar o tipo de interrupção
-* 1 bit para acionar o buzzer
+* 4 bits de dados [RA3|RA2|RA1|RA0]
+* 1 bit de interrupção [RB3]
+* 1 bit para identificar o tipo de interrupção [RB4]
+* 1 bit para acionar o buzzer [RA4]
 
 #Wi-fi
 ##Formato da mensagem recebida

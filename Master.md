@@ -1,7 +1,7 @@
 #Visão geral
 O submódulo Master é responsável por realizar a interface entre o [módulo atendente](https://github.com/QueueManager/AttendantModule.X) e o display. 
 
-Este submódulo é implementado em um [PIC16F628A]() e possui duas funcinalidades básicas:
+Este submódulo é implementado em um [PIC16F628A](https://github.com/QueueManager/LED_DisplayModule/blob/175f12ca2fb36be9b15a39f7bc4fe3df6267cf8d/docs/PIC16f628.pdf) e possui duas funcinalidades básicas:
 * Receber uma senha por meio da comunicação wi-fi.
 * Controlar os dois PICs slaves.
 
